@@ -1,51 +1,27 @@
-# Ignore list for Eagle, a PCB layout tool
+```
+# Build artifacts
+dist/
+build/
+*.js.map
+*.css.map
 
-# Backup files
-*.s#?
-*.b#?
-*.l#?
-*.b$?
-*.s$?
-*.l$?
+# Dependencies
+node_modules/
 
-# Eagle project file
-# It contains a serial number and references to the file structure
-# on your computer.
-# comment the following line if you want to have your project file included.
-eagle.epf
+# Logs and temp files
+*.log
+*.tmp
 
-# Autorouter files
-*.pro
-*.job
+# Environment
+.env
+.env.local
+*.env.*
 
-# CAM files
-*.$$$
-*.cmp
-*.ly2
-*.l15
-*.sol
-*.plc
-*.stc
-*.sts
-*.crc
-*.crs
+# Editors
+.vscode/
+.idea/
 
-*.dri
-*.drl
-*.gpi
-*.pls
-*.ger
-*.xln
-
-*.drd
-*.drd.*
-
-*.s#*
-*.b#*
-
-*.info
-
-*.eps
-
-# file locks introduced since 7.x
-*.lck
+# OS generated files
+.DS_Store
+Thumbs.db
+```
