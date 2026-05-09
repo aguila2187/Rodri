@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce la historia de Café Tentación Sorata - Pasión por el café boliviano">
+    <meta name="theme-color" content="#6F4E37">
+    <title>Nosotros - Café Tentación Sorata</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="manifest" href="../manifest.json">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        .about-hero {
+            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+            color: white;
+            text-align: center;
+            padding: 10rem 2rem 5rem;
+            margin-top: 0;
+        }
+        .about-hero h1 {
+            font-family: var(--font-heading);
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+        .about-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+        .story-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-bottom: 4rem;
+        }
+        .story-image {
+            background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-secondary) 100%);
+            border-radius: 20px;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 8rem;
+            box-shadow: var(--shadow-lg);
+        }
+        .story-text h2 {
+            font-family: var(--font-heading);
+            color: var(--color-primary);
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .story-text p {
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .value-card {
+            text-align: center;
+            padding: 2rem;
+            background: var(--color-light);
+            border-radius: 15px;
+            transition: var(--transition);
+        }
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .value-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .value-card h3 {
+            font-family: var(--font-heading);
+            color: var(--color-primary);
+            margin-bottom: 0.5rem;
+        }
+        .team-section {
+            background: var(--color-light);
+            padding: 4rem 2rem;
+            margin-top: 4rem;
+        }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .team-member {
+            text-align: center;
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+        .member-avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-primary) 100%);
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+        }
+        .team-member h3 {
+            font-family: var(--font-heading);
+            color: var(--color-primary);
+            margin-bottom: 0.5rem;
+        }
+        .team-member p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .story-section {
+                grid-template-columns: 1fr;
+            }
+            .story-image {
+                height: 300px;
+            }
+            .about-hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header / Navegación -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>☕ Café Tentación</h1>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Inicio</a></li>
+                <li><a href="menu.html" class="nav-link">Menú</a></li>
+                <li><a href="nosotros.html" class="nav-link active">Nosotros</a></li>
+                <li><a href="galeria.html" class="nav-link">Galería</a></li>
+                <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About Hero -->
+    <section class="about-hero">
+        <h1>Nuestra Historia</h1>
+        <p>Pasión por el café en el corazón de los Andes</p>
+    </section>
+
+    <!-- Contenido Principal -->
+    <div class="about-content">
+        <!-- Historia -->
+        <section class="story-section">
+            <div class="story-image">🏔️</div>
+            <div class="story-text">
+                <h2>Nuestros Orígenes</h2>
+                <p>Café Tentación nació en 2010 en las montañas de Sorata, cuando nuestra fundadora María Fernández descubrió el potencial excepcional de los granos de café cultivados en las laderas andinas.</p>
+                <p>Lo que comenzó como una pequeña cafetería familiar, se ha convertido en un referente del café de especialidad en Bolivia, manteniendo siempre nuestro compromiso con la calidad y el comercio justo.</p>
+                <p>Cada taza que servimos cuenta la historia de las familias agricultoras que cultivan con amor estos granos excepcionales a más de 2,000 metros sobre el nivel del mar.</p>
+            </div>
+        </section>
+
+        <!-- Valores -->
+        <section>
+            <h2 style="font-family: var(--font-heading); color: var(--color-primary); font-size: 2.5rem; text-align: center; margin-bottom: 1rem;">Nuestros Valores</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">🌱</div>
+                    <h3>Sostenibilidad</h3>
+                    <p>Prácticas agrícolas responsables</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h3>Comercio Justo</h3>
+                    <p>Pago digno a agricultores</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">⭐</div>
+                    <h3>Calidad</h3>
+                    <p>Selección premium de granos</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">💚</div>
+                    <h3>Pasión</h3>
+                    <p>Amor por cada detalle</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Equipo -->
+    <section class="team-section">
+        <h2 style="font-family: var(--font-heading); color: var(--color-primary); font-size: 2.5rem; text-align: center; margin-bottom: 3rem;">Nuestro Equipo</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <div class="member-avatar">👩‍🍳</div>
+                <h3>María Fernández</h3>
+                <p>Fundadora & Maestra Cafetera</p>
+            </div>
+            <div class="team-member">
+                <div class="member-avatar">👨‍🍳</div>
+                <h3>Carlos Mamani</h3>
+                <p>Jefe de Baristas</p>
+            </div>
+            <div class="team-member">
+                <div class="member-avatar">👩‍🎨</div>
+                <h3>Ana Quispe</h3>
+                <p>Repostería Artesanal</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Café Tentación</h3>
+                    <p>El mejor café de los Andes bolivianos</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Horarios</h4>
+                    <p>Lun - Vie: 7:00 AM - 9:00 PM</p>
+                    <p>Sáb - Dom: 8:00 AM - 10:00 PM</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📞 +591 777 12345</p>
+                    <p>✉️ info@cafetentacion.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Café Tentación Sorata. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/app.js"></script>
+</body>
+</html>

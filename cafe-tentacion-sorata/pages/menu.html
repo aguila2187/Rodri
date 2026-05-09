@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Menú de Café Tentación Sorata - Bebidas y postres deliciosos">
+    <meta name="theme-color" content="#6F4E37">
+    <title>Menú - Café Tentación Sorata</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="manifest" href="../manifest.json">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        .menu-section {
+            margin-bottom: 3rem;
+        }
+        .menu-category {
+            font-family: var(--font-heading);
+            color: var(--color-primary);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid var(--color-accent);
+            padding-bottom: 0.5rem;
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+            border-bottom: 1px dashed rgba(111, 78, 55, 0.3);
+        }
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+        .menu-item-info h4 {
+            font-family: var(--font-heading);
+            color: var(--color-dark);
+            font-size: 1.2rem;
+            margin-bottom: 0.3rem;
+        }
+        .menu-item-info p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        .menu-item-price {
+            font-weight: 700;
+            color: var(--color-primary);
+            font-size: 1.2rem;
+        }
+        .menu-hero {
+            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+            color: white;
+            text-align: center;
+            padding: 8rem 2rem 4rem;
+            margin-top: 0;
+        }
+        .menu-hero h1 {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .menu-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header / Navegación -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>☕ Café Tentación</h1>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Inicio</a></li>
+                <li><a href="menu.html" class="nav-link active">Menú</a></li>
+                <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+                <li><a href="galeria.html" class="nav-link">Galería</a></li>
+                <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Menú Hero -->
+    <section class="menu-hero">
+        <h1>Nuestro Menú</h1>
+        <p>Descubre nuestros deliciosos cafés y especialidades</p>
+    </section>
+
+    <!-- Contenido del Menú -->
+    <div class="menu-container">
+        <!-- Cafés Calientes -->
+        <section class="menu-section">
+            <h2 class="menu-category">☕ Cafés Calientes</h2>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Espresso</h4>
+                    <p>Café intenso y concentrado</p>
+                </div>
+                <div class="menu-item-price">Bs 10</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Cappuccino</h4>
+                    <p>Espresso con leche vaporizada y espuma</p>
+                </div>
+                <div class="menu-item-price">Bs 15</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Cappuccino Sorata</h4>
+                    <p>Especialidad de la casa con canela</p>
+                </div>
+                <div class="menu-item-price">Bs 18</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Mocha Andino</h4>
+                    <p>Chocolate artesanal con espresso</p>
+                </div>
+                <div class="menu-item-price">Bs 18</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Latte</h4>
+                    <p>Leche vaporizada con espresso suave</p>
+                </div>
+                <div class="menu-item-price">Bs 14</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Americano</h4>
+                    <p>Espresso diluido en agua caliente</p>
+                </div>
+                <div class="menu-item-price">Bs 12</div>
+            </div>
+        </section>
+
+        <!-- Cafés Fríos -->
+        <section class="menu-section">
+            <h2 class="menu-category">🧊 Cafés Fríos</h2>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Cold Brew</h4>
+                    <p>Café macerado en frío por 24 horas</p>
+                </div>
+                <div class="menu-item-price">Bs 20</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Iced Latte</h4>
+                    <p>Latte servido con hielo</p>
+                </div>
+                <div class="menu-item-price">Bs 18</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Frappuccino</h4>
+                    <p>Café frappé con crema batida</p>
+                </div>
+                <div class="menu-item-price">Bs 22</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Affogato</h4>
+                    <p>Helado de vainilla con espresso caliente</p>
+                </div>
+                <div class="menu-item-price">Bs 25</div>
+            </div>
+        </section>
+
+        <!-- Postres -->
+        <section class="menu-section">
+            <h2 class="menu-category">🍰 Postres</h2>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Tarta de Queso</h4>
+                    <p>Receta casera con frutos rojos</p>
+                </div>
+                <div class="menu-item-price">Bs 25</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Brownie</h4>
+                    <p>Chocolate belga con nueces</p>
+                </div>
+                <div class="menu-item-price">Bs 20</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Croissant</h4>
+                    <p>Mantequilla francesa recién horneado</p>
+                </div>
+                <div class="menu-item-price">Bs 15</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Alfajores</h4>
+                    <p>Dulce de leche argentino (3 unidades)</p>
+                </div>
+                <div class="menu-item-price">Bs 18</div>
+            </div>
+        </section>
+
+        <!-- Snacks -->
+        <section class="menu-section">
+            <h2 class="menu-category">🥪 Snacks</h2>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Sándwich Club</h4>
+                    <p>Pollo, tocino, lechuga y tomate</p>
+                </div>
+                <div class="menu-item-price">Bs 30</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Empanada</h4>
+                    <p>Queso o carne (elección)</p>
+                </div>
+                <div class="menu-item-price">Bs 12</div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-info">
+                    <h4>Ensalada César</h4>
+                    <p>Lechuga, crutones, parmesano y aderezo</p>
+                </div>
+                <div class="menu-item-price">Bs 28</div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Café Tentación</h3>
+                    <p>El mejor café de los Andes bolivianos</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Horarios</h4>
+                    <p>Lun - Vie: 7:00 AM - 9:00 PM</p>
+                    <p>Sáb - Dom: 8:00 AM - 10:00 PM</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📞 +591 777 12345</p>
+                    <p>✉️ info@cafetentacion.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Café Tentación Sorata. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/app.js"></script>
+</body>
+</html>
